@@ -1,0 +1,9 @@
+# Ignore the heavy provider binaries
+.terraform/
+
+# Ignore the state files (Security risk!)
+*.tfstate
+*.tfstate.*
+
+# Ignore variables that might have secrets
+*.tfvars
